@@ -1,39 +1,12 @@
-# Building MX10 Print Studio
+# Building MX10 Print Studio v1.0.1
 
-## Build environment
+## Environment
+Windows 11 x64, Python 3.15 x64 (use the original patch version if available), Inno Setup 6. The dependency snapshot records the original Python packages, not wheel hashes or native toolchain versions. This is a version-pinned rebuild procedure, not a guarantee of identical binary output.
 
-- Windows 11 (64-bit)
-- Python 3.15 (64-bit)
-- PyInstaller 6.22.3
-- Inno Setup 6
+## Build
+Clone the repository, including LICENSE, THIRD_PARTY_NOTICES.md and third_party_licenses/. Run `Compilar_release.bat` from CMD. The script creates `.venv-release`, installs the recorded versions, checks dependencies, builds using `MX10_Print_Studio.spec` and compiles `MX10.iss`. Output is in dist/ and Output/. If Inno Setup is elsewhere, open MX10.iss manually after building the executable. Save build-environment.txt with build records (do not publish private paths). The original Compilar_v10.bat is a legacy, unpinned build path.
 
-## Build instructions
+## Replacing libraries
+After the first build, install a compatible locally modified wheel into `.venv-release` using `.venv-release\Scripts\python.exe -m pip install --no-deps --force-reinstall PATH_TO_WHEEL`. For pystray, build the wheel from the modified source first using its upstream build instructions. Run `Compilar_release.bat --reuse` to package without reinstalling dependencies. For PyMuPDF/MuPDF, follow the matching upstream native build instructions and install the resulting compatible wheel before running --reuse. Check the resulting executable on Windows. No signature or technical restriction is intentionally required to run a modified build.
 
-1. Download or clone this repository.
-2. Create a Python virtual environment.
-3. Install the dependencies listed in `requirements-build-snapshot.txt`.
-4. Run `Compilar_v10.bat`.
-5. Open `MX10.iss` in Inno Setup.
-6. Compile the installer.
-
-The generated executable and installer will be located in the `dist` and `Output` directories.
-
-## Third-party source code
-
-The following source archives are provided with Release v1.0.1:
-
-- `pymupdf-1.28.2.tar.gz`
-- `mupdf-1.28.2-source.tar.gz`
-- `pystray-0.19.5.tar.gz`
-
-## Modified libraries
-
-Users may modify the source code and rebuild the application using compatible modified versions of its dependencies.
-
-To use a modified library, install it into the build environment before packaging the application. Ensure that the build script does not overwrite the modified dependency.
-
-## Licensing
-
-MX10 Print Studio is distributed under the GNU AGPL v3.0 license.
-
-Third-party components retain their respective licenses. See `THIRD_PARTY_NOTICES.md` and `third_party_licenses/` for additional information.
+The release draft includes source archives for PyMuPDF 1.28.2, MuPDF 1.28.2 and pystray 0.19.5. Verify exact archive contents and correspondence with the binary before public distribution. See THIRD_PARTY_NOTICES.md. This procedure has not yet been exercised on Windows and does not certify license compliance.
