@@ -17,6 +17,10 @@ Name: "startup"; Description: "Iniciar con Windows"
 Source: "dist\MX10_Print_Studio.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "Registrar_MX10.ps1"; DestDir: "{app}"; Flags: ignoreversion
 Source: "Quitar_MX10.ps1"; DestDir: "{app}"; Flags: ignoreversion
+Source: "LICENSE"; DestDir: "{app}"; Flags: ignoreversion
+Source: "THIRD_PARTY_NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion
+Source: "requirements-build-snapshot.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "third_party_licenses\*"; DestDir: "{app}\third_party_licenses"; Flags: ignoreversion recursesubdirs createallsubdirs
 [Icons]
 Name: "{group}\MX10 Print Studio"; Filename: "{app}\MX10_Print_Studio.exe"
 Name: "{group}\Configuración"; Filename: "{app}\MX10_Print_Studio.exe"; Parameters: "--config"
