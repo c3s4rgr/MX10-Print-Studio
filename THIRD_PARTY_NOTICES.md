@@ -1,15 +1,65 @@
-# Third-party references — preliminary inventory
+# Third-party notices — MX10 Print Studio v1.0.1
 
-This inventory is not a complete redistribution license bundle. Verify exact installed versions, transitive dependencies, bundled native libraries and their notices before public release.
+Project: https://github.com/c3s4rgr/MX10-Print-Studio
+Project license selected by maintainer: GNU AGPL v3.
 
-- [Bleak](https://github.com/hbldh/bleak): MIT.
-- [Pillow](https://github.com/python-pillow/Pillow): HPND and bundled component licenses.
-- [PyMuPDF / MuPDF](https://pymupdf.io/licensing): AGPL v3 or commercial license.
-- [pystray](https://github.com/moses-palmer/pystray): LGPL v3.
-- [PyInstaller](https://pyinstaller.org/en/stable/license.html): GPL with bootloader exception and other terms.
-- [Inno Setup](https://jrsoftware.org/): verify installed version terms.
-- Python and its bundled components: verify redistribution notices.
+## Scope
 
-Protocol reference recorded in the original project: [ouor/my-bt-printers MX10 documentation](https://github.com/ouor/my-bt-printers/blob/main/docs/devices/MX10.md). Review upstream license and provenance before publishing.
+This is a preliminary inventory, not a certification of redistribution compliance.
+The `third_party_licenses/` directory preserves license and copyright documents
+collected from the original build virtual environment. It includes build-only
+tools as well as runtime packages; inclusion does not imply that every package
+is shipped. `requirements-build-snapshot.txt` records the environment, not a
+verified reproducible build lock. Third-party works remain under their own terms.
 
-Proposed project license: AGPL v3, pending owner approval. No new license has been assigned by this preparation step.
+## Principal dependencies
+
+| Component | Version | Terms identified |
+| --- | --- | --- |
+| Bleak | 2.1.1 | MIT |
+| Pillow | 12.3.0 | PIL/Pillow and bundled notices |
+| PyMuPDF | 1.28.2 | AGPL v3 or Artifex commercial license |
+| pystray | 0.19.5 | LGPL v3 |
+| PyInstaller | 6.22.3 | GPL with distribution exception and other terms |
+| PyWinRT runtime | 4.2.1 | MIT |
+| PyWinRT Windows bindings | 4!10.0.28000.2957 | MIT |
+| Other Python packages | See snapshot | See preserved notices |
+
+PyMuPDF's collected COPYING contains only a short dual-license statement;
+it does not contain the full AGPL text. The project LICENSE must be retained.
+See https://www.gnu.org/licenses/agpl-3.0.html and https://pymupdf.io/licensing.
+The matching corresponding source for PyMuPDF and MuPDF and other covered
+components must be provided as required, not just the source of this application.
+For pystray, verify the LGPL requirements for a frozen executable, including
+the user's ability to modify/replace the library and relink as applicable.
+
+## References and outstanding provenance
+
+- Protocol documentation: https://github.com/ouor/my-bt-printers/blob/main/docs/devices/MX10.md
+- PyInstaller: https://pyinstaller.org/en/stable/license.html
+- PyMuPDF: https://github.com/pymupdf/PyMuPDF
+- MuPDF: https://mupdf.com/
+- Inno Setup: https://jrsoftware.org/
+
+Before public binary release, verify the exact upstream source revisions and
+license obligations for any copied/adapted code, native libraries (including
+Python, Tcl/Tk, OpenSSL, libffi, libtommath, zlib, MuPDF and Microsoft runtime),
+Pillow/MuPDF embedded components, and the installed Inno Setup version.
+Check the actual executable contents and provide all required notices and
+corresponding source. Include the applicable notices with the installer itself.
+The following DLL names were observed in the PyInstaller Analysis-00.toc;
+this is not an exhaustive inventory of embedded components:
+
+- `MSVCP140.dll`
+- `VCRUNTIME140.dll`
+- `VCRUNTIME140_1.dll`
+- `libcrypto-3.dll`
+- `libffi-8.dll`
+- `libssl-3.dll`
+- `libtommath.dll`
+- `mupdfcpp64.dll`
+- `python3.dll`
+- `python315.dll`
+- `tcl90.dll`
+- `tcl9tk90.dll`
+- `zlib1.dll`
