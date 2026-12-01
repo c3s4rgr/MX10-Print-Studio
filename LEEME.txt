@@ -1,0 +1,10 @@
+MX10 Printer v0.1 - prototipo experimental
+1. Extraer todo el ZIP a una carpeta local.
+2. Instalar Python 3.11 o 3.12 desde python.org si no está instalado.
+3. Ejecutar Iniciar.bat. La primera ejecución requiere internet para instalar dependencias.
+4. Cerrar Fun Print y cualquier pestaña conectada a la impresora. Encender MX10 y activar Bluetooth.
+5. Buscar y comprobar MX10, luego imprimir prueba. Si falla, copiar el registro y diagnostico.txt si existe.
+6. Crear_EXE.bat permite compilar dist/MX10_Printer.exe localmente una vez verificado el funcionamiento.
+No es todavía una impresora registrada en Windows. No requiere administrador ni cambiar seguridad.
+El envío utiliza tramas de 384 píxeles, CRC8 y canal AE01; conserva la intensidad predeterminada de la impresora. Referencia del protocolo: https://github.com/ouor/my-bt-printers/blob/main/docs/devices/MX10.md y mx10_protocol.py del mismo repositorio. Código de este prototipo escrito de forma independiente.
+No probado en hardware real; puede requerir ajustar pausas, comandos o control de flujo.

@@ -1,0 +1,8 @@
+MX10 Printer v0.2 - prueba experimental IPP
+1. Extraiga el ZIP en una carpeta nueva. Cierre v0.1, Fun Print y Cat Printer Web.
+2. Abra Iniciar_IPP.bat. Espere el mensaje MX10 IPP. Mantenga la ventana abierta.
+3. Ejecute Registrar_impresora.bat. Si solicita permisos, ejecute como administrador.
+4. Busque MX10 Printer en Impresoras y escaneres. Si falla el registro, envie captura de ambas ventanas. Alternativa: agregar manualmente una impresora mediante URL http://127.0.0.1:8631/ipp/print.
+5. Imprima una sola pagina con texto corto, elija papel 48 x 80 mm si aparece. Envie captura del registro y resultado.
+6. Para retirar la cola, Quitar_impresora.bat (administrador si necesario).
+El servidor escucha solo en el equipo local. No es un servicio: al cerrar la ventana deja de funcionar. No use v0.1 simultaneamente. La cola experimental no implementa todas las funciones IPP, cancelacion ni persistencia. Si falla Bluetooth, vuelva a enviar manualmente. El motor conserva los comandos y tiempos de v0.1. Papel 48 x 80 mm es una eleccion provisional de area imprimible, no el ancho del rollo. El programa original permanece disponible con Iniciar.bat. No probado en Windows; no contiene EXE precompilado.

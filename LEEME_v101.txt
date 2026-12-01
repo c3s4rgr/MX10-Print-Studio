@@ -1,0 +1,5 @@
+﻿MX10 Print Studio 1.0.1 - Solo cambios del instalador.
+Cierre la aplicación residente. Para evitar dos instalaciones, desinstale primero la versión 1.0 si va a probar esta actualización. No borre la carpeta de preferencias LOCALAPPDATA\MX10 Print Studio.
+Puede copiar MX10.iss y Registrar_MX10.ps1 actualizados sobre su carpeta de compilación anterior, conservando dist\MX10_Print_Studio.exe. Compile MX10.iss con Ctrl+F9 en Inno Setup.
+Ejecute el nuevo Setup mediante doble clic normal (no usar Ejecutar como administrador). Acepte UAC. El instalador se instala en Program Files y registra la cola sin consola visible. Inicio automático opcional para todos los usuarios; recomendado en equipos de un solo usuario.
+Si se produce un error consulte registro_instalacion.log. El instalador no está firmado: SmartScreen puede advertir por separado. No se ha validado en Windows.

@@ -1,0 +1,16 @@
+MX10 v0.3 - optimizacion experimental
+Cierre el servidor anterior. Extraiga esta version en una carpeta nueva.
+Ejecute Iniciar_IPP.bat y deje la ventana abierta. No vuelva a registrar
+la impresora si ya funciona: se conserva la misma direccion IPP.
+Imprima una pagina corta desde Windows. El perfil inicial es normal.
+Use Configurar_velocidad.bat para cambiar el perfil entre trabajos.
+Compare siempre la misma pagina y revise que no falten lineas.
+Si hay fallos, vuelva a compatible: conserva la transmision de v0.2.
+El registro muestra filas, bytes, paquetes y segundos de transmision;
+no mide el tiempo fisico total de impresion ni confirma el papel.
+Normal/rapido/turbo agrupan filas y usan escritura sin respuesta cuando
+esta disponible. El limite de paquete depende de la caracteristica BLE.
+No se implementa control de flujo por notificaciones: los perfiles
+rapidos pueden saturar el buffer. No se reintenta automaticamente para
+evitar impresiones duplicadas. El servidor aun requiere ventana abierta.
+No ejecute la interfaz de diagnostico a la vez que imprime por IPP.

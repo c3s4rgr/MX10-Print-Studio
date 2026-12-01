@@ -1,0 +1,9 @@
+MX10 v0.6 experimental. Cierre el servidor anterior (tambien icono residente).
+Descomprima, ejecute Iniciar_IPP.bat y pruebe con intensidad normal.
+Configurar_impresion.bat permite elegir original (sin comando energia), clara,
+normal, oscura e intensa. Cambios aplicados a trabajos siguientes.
+Contraste 50 mantiene conversion original. Aumentarlo oscurece tonos medios.
+Pruebe textos cortos con bateria cargada. Si se calienta demasiado o falla,
+detenga la impresion y vuelva a original. Valores de energia experimentales,
+no calibrados fisicamente en su unidad. No se modifica IPP ni velocidad.
+Para residente use Instalar_residente.bat desde la nueva carpeta.

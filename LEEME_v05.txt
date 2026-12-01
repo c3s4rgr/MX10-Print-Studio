@@ -1,0 +1,13 @@
+MX10 v0.5 experimental
+Cierre el servidor anterior antes de iniciar este. Mantenga esta carpeta en un lugar permanente.
+Primero pruebe Iniciar_IPP.bat y un documento corto. No vuelva a registrar la impresora salvo necesidad.
+Papel de 56 mm anunciado, pagina nominal 80 mm; recorte final automatico y margen raster de 5 mm.
+Windows puede conservar el formato anterior en cache. Revise preferencias antes de cambiar el registro.
+Los margenes laterales de 4 mm se recortan en raster de ancho completo; el contenido debe quedar dentro de 48 mm.
+El comando de avance del firmware se conserva, por lo que el margen fisico puede superar 5 mm.
+Para desactivar recorte o cambiar margen edite papel.json (recortar: false, margen_mm: 5).
+Perfil directo: 244 bytes maximo, sin pausa artificial, escritura sin respuesta.
+Una vez probada la impresion cierre Iniciar_IPP.bat y ejecute Instalar_residente.bat.
+El icono junto al reloj permite salir y abrir servidor.log. Inicio automatico al iniciar sesion, no servicio.
+Quitar_inicio_automatico.bat desactiva el arranque. Iniciar_residente.bat inicia manualmente.
+No ejecute dos servidores simultaneamente. No probado fisicamente ni en Windows por el desarrollador.

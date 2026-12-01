@@ -1,0 +1,8 @@
+MX10 Print Studio 1.0 - candidato a instalador
+1. Cierre el servidor anterior (tambien el icono residente). Desactive su inicio automatico anterior si existe.
+2. Instale Inno Setup 6 y ejecute Compilar_v10.bat en Windows con Python instalado.
+3. El ejecutable se genera en dist; el instalador en Output.
+4. Ejecute el instalador, acepte la elevacion para registrar la impresora si corresponde.
+5. Compruebe el icono junto al reloj e imprima desde Windows. La cola existente se reutiliza.
+Antes de desinstalar cierre el icono residente. El desinstalador intenta quitar MX10 Printer con permisos de administrador; conserva preferencias en LocalAppData.
+La compilacion y el registro automatico no se han probado en Windows. El motor de impresion de v0.8.1 permanece sin cambios.

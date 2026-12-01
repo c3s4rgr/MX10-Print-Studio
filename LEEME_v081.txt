@@ -1,0 +1,1 @@
+v0.8.1: ajuste proporcional sin recorte lateral, margenes adicionales en mm, margen inferior blanco. Ajustar contenido elimina espacio lateral blanco antes de escalar. Los margenes se suman al margen fisico del cabezal. Cierre el servidor anterior y ejecute Iniciar_IPP.bat. No registre de nuevo. Compilar_v08.bat genera el instalador actualizado.

@@ -1,0 +1,15 @@
+MX10 Print Studio v0.8 — fuentes y compilación Windows 11
+Cierre el servidor y el residente de v0.7 antes de iniciar v0.8.
+Para probar sin compilar: Iniciar_IPP.bat y Configurar_impresion.bat.
+Para generar EXE autónomo: instale Python 3.12 y ejecute Compilar_v08.bat.
+Para generar Setup.exe además, instale Inno Setup 6 (https://jrsoftware.org/isinfo.php).
+La compilación requiere Internet para descargar dependencias. El uso posterior no.
+El EXE está en dist; Setup en Output. No se incluyen binarios precompilados.
+Con el EXE, preferencias y registros se guardan en %LOCALAPPDATA%\MX10 Print Studio.
+Configuración inicial: Normal 12000, vista previa activa, Floyd-Steinberg, papel 56 mm,
+recorte automático, margen 5 mm, transmisión directa. Se puede restablecer desde el panel.
+Si ya instaló la impresora, no vuelva a registrarla. El instalador conserva la cola existente.
+Quite el inicio automático anterior con Quitar_inicio_automatico.bat de v0.7.
+Para desinstalar: salga del icono residente, desinstale desde Configuración de Windows.
+Si también desea eliminar la cola, use Impresoras y escáneres o Quitar_impresora.bat.
+La compilación y la instalación deben validarse en Windows; no se probaron físicamente aquí.

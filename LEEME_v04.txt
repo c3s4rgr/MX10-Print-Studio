@@ -1,0 +1,6 @@
+MX10 Printer v0.4 experimental
+Cerrar servidor anterior, extraer en carpeta nueva y ejecutar Iniciar_IPP.bat. No registrar nuevamente.
+Perfil 5: usa MTU negociado para escritura con respuesta, y capacidad anunciada para escritura sin respuesta. No fuerza paquetes mayores que la capacidad informada.
+Perfil 6: añade compresion BF por filas cuando reduce el tamano. Probar primero con texto corto y comprobar todas las filas. Si falla, apagar y encender impresora y volver al perfil 5 o 4.
+Perfiles 1-4 conservan comportamiento anterior. En 5-6 se atienden notificaciones AE de pausa y reanudacion; si no llega reanudacion en 20 segundos se aborta. No se garantiza que todo firmware emita esas notificaciones. No se reenvian trabajos automaticamente.
+No se cambia IPP, energia ni velocidad mecanica. Enviar captura desde BLE: hasta Transmision: para diagnostico. La ventana debe permanecer abierta.
